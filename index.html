@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p5.js 과제 모음</title>
+    <!-- 이 파일 하나에 CSS까지 모두 넣은 버전 -->
+    <style>
+        /* 전체 기본 스타일 */
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            text-align: center;
+            padding: 24px 16px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        /* 2×2 과제 블록 레이아웃 (1행: 1|4, 2행: 2|3) */
+        #projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2열 */
+            grid-auto-rows: minmax(160px, 1fr);    /* 각 블록 최소 높이 */
+            gap: 16px;                             /* 블록 사이 간격 */
+            max-width: 900px;
+            margin: 0 auto 40px;
+            padding: 0 16px;
+        }
+
+        /* 각 과제 블록 공통 스타일 */
+        .project {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        /* 블록 전체가 클릭 가능하도록 */
+        .project a {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            padding: 24px 12px;
+            text-decoration: none;
+            color: #333;
+            text-align: center;
+        }
+
+        /* 텍스트 스타일 */
+        .project h2 {
+            margin: 0 0 8px;
+            font-size: 1.2rem;
+        }
+
+        .project p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* 마우스 오버 효과 */
+        .project:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: 0.15s;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>나의 p5.js 과제</h1>
+        <p>아래 네 개의 과제 블록을 클릭하여 각 p5.js 작품을 감상하세요.</p>
+    </header>
+
+    <section id="projects">
+        <!-- 1, 4가 첫 줄 -->
+        <div class="project">
+            <a href="sample1/index.html">
+                <h2>과제 1</h2>
+                <p>추상화를 그려보자.</p>
+            </a>
+        </div>
+
+        <div class="project">
+            <a href="sample4/index.html">
+                <h2>과제 4</h2>
+                <p>자신이 만든 아트 작품에 시간에 따른 움직임을 부여하자.</p>
+            </a>
+        </div>
+
+        <!-- 2, 3이 둘째 줄 -->
+        <div class="project">
+            <a href="sample2/index.html">
+                <h2>과제 2</h2>
+                <p>자신의 캐리커쳐를 그려보자.</p>
+            </a>
+        </div>
+
+        <div class="project">
+            <a href="sample3/index.html">
+                <h2>과제 3</h2>
+                <p>자신의 캐리커쳐에 움직임을 부여하자.</p>
+            </a>
+        </div>
+    </section>
+</body>
+</html>
